@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Alex Mercer — Software Engineer & Product Designer building clean, fast, accessible web experiences." />
+  <title>Alex Mercer — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Alex Mercer Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Alex Mercer</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <button
+              class="theme-toggle"
+              id="theme-toggle"
+              type="button"
+              aria-label="Toggle dark mode"
+              title="Toggle dark mode"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Available for select projects &amp; roles</p>
+          <h1 class="hero-title">
+            Building thoughtful, fast software for the <em>modern web</em>.
+          </h1>
+          <p class="hero-subtitle">
+            I’m Alex Mercer, a full-stack developer and interface designer focused on
+            clear architecture, crisp typography, and resilient user experiences.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Selected Work</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">01 / About</p>
+          <h2 class="section-title">A little about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio reveal">
+            <p>
+              Over the past five years, I’ve partnered with early-stage teams and
+              established product groups to turn complex workflows into intuitive
+              interfaces. I care deeply about web fundamentals, accessibility,
+              and writing maintainable code that stays simple as products grow.
+            </p>
+            <p>
+              When I’m away from the keyboard, you can usually find me sketching UI
+              concepts, reading design history, or making pour-over coffee.
+            </p>
+          </div>
+
+          <div class="about-skills reveal">
+            <h3 class="skills-heading">Core Stack</h3>
+            <ul class="skills-list" aria-label="Technical skills">
+              <li class="skill-pill">HTML &amp; CSS</li>
+              <li class="skill-pill">JavaScript / TypeScript</li>
+              <li class="skill-pill">React &amp; Next.js</li>
+              <li class="skill-pill">Node.js</li>
+              <li class="skill-pill">PostgreSQL</li>
+              <li class="skill-pill">REST &amp; GraphQL</li>
+              <li class="skill-pill">Accessibility (WCAG)</li>
+              <li class="skill-pill">UI Systems &amp; Figma</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">02 / Work</p>
+          <div class="section-header-row">
+            <h2 class="section-title">Selected Projects</h2>
+            <div class="filter-group" role="group" aria-label="Filter projects by category">
+              <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+              <button class="filter-btn" type="button" data-filter="web">Web App</button>
+              <button class="filter-btn" type="button" data-filter="design">Design System</button>
+              <button class="filter-btn" type="button" data-filter="tool">Developer Tool</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-preview preview-1" aria-hidden="true">
+              <span class="preview-badge">Web App</span>
+              <div class="preview-mockup">
+                <span class="mock-bar"></span>
+                <span class="mock-line short"></span>
+                <span class="mock-line"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Northstar Habit Tracker</h3>
+              <p class="project-desc">
+                A calm, offline-first daily routine tracker with keyboard shortcuts,
+                streak analytics, and zero account friction.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>TypeScript</li>
+                <li>IndexedDB</li>
+                <li>CSS Grid</li>
+              </ul>
+              <div class="project-links">
+                <a href="#contact" class="project-link">Live Demo &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <div class="project-preview preview-2" aria-hidden="true">
+              <span class="preview-badge">Design System</span>
+              <div class="preview-mockup">
+                <span class="mock-dots"><i></i><i></i><i></i></span>
+                <span class="mock-line"></span>
+                <span class="mock-line short"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Kestrel UI Primitives</h3>
+              <p class="project-desc">
+                A lightweight accessible component library built with semantic HTML,
+                ARIA patterns, and themeable CSS custom properties.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>CSS Tokens</li>
+                <li>React</li>
+                <li>WCAG 2.2</li>
+              </ul>
+              <div class="project-links">
+                <a href="#contact" class="project-link">Documentation &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tool">
+            <div class="project-preview preview-3" aria-hidden="true">
+              <span class="preview-badge">Developer Tool</span>
+              <div class="preview-mockup">
+                <span class="mock-line short"></span>
+                <span class="mock-line"></span>
+                <span class="mock-bar"></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Pulse API Inspector</h3>
+              <p class="project-desc">
+                A fast browser-based HTTP request tester and JSON diff viewer designed
+                for debugging webhooks and REST endpoints locally.
+              </p>
+              <ul class="project-tags" aria-label="Technologies used">
+                <li>Node.js</li>
+                <li>WebSockets</li>
+                <li>Vite</li>
+              </ul>
+              <div class="project-links">
+                <a href="#contact" class="project-link">View Case Study &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="section-kicker">03 / Contact</p>
+            <h2 class="section-title">Let’s work together</h2>
+            <p class="contact-lead">
+              Have a project in mind, a role to discuss, or just want to say hello?
+              Send a message below or reach out directly via email.
+            </p>
+
+            <div class="contact-direct">
+              <a href="mailto:hello@alexmercer.dev" class="email-link">hello@alexmercer.dev</a>
+              <button type="button" class="copy-btn" id="copy-email" data-email="hello@alexmercer.dev">
+                Copy email
+              </button>
+            </div>
+
+            <ul class="social-links" aria-label="Social links">
+              <li><a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href="https://x.com" target="_blank" rel="noreferrer">X / Twitter</a></li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Doe" required autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me a little about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Alex Mercer. Built with clean HTML, CSS &amp; JS.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="portfolio/script.js"></script>
+</body>
+</html>
